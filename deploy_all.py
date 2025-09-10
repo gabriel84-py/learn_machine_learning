@@ -1,0 +1,12 @@
+import os
+os.system("sudo su -")
+os.system("apt-get update")
+os.system("apt-get install python")
+os.system("git clone https://github.com/trustedsec/ptf /opt/ptf")
+os.system("cd /opt/ptf && ./ptf")
+os.system("use modules/exploitation/install_update_all")
+os.system("use modules/intelligence-gathering/install_update_all")
+os.system("use modules/post-exploitation/install_update_all")
+os.system("use modules/powershell/install_update_all")
+os.system("use modules/vulnerability-analysis/install_update_all")
+os.system("cd /pentest")
